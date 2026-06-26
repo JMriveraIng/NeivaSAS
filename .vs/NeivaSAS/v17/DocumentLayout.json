@@ -1,0 +1,99 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{259797B3-D622-4D6F-88E9-DEB734290B7D}|NeivaSAS.csproj|d:\\documents\\unad\\estructura de datos\\2024\\neivasas\\registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{259797B3-D622-4D6F-88E9-DEB734290B7D}|NeivaSAS.csproj|solutionrelative:registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259797B3-D622-4D6F-88E9-DEB734290B7D}|NeivaSAS.csproj|D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{259797B3-D622-4D6F-88E9-DEB734290B7D}|NeivaSAS.csproj|solutionrelative:registros.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{259797B3-D622-4D6F-88E9-DEB734290B7D}|NeivaSAS.csproj|D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\pilaacueducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{259797B3-D622-4D6F-88E9-DEB734290B7D}|NeivaSAS.csproj|solutionrelative:pilaacueducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 210,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Registros.cs",
+              "DocumentMoniker": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\Registros.cs",
+              "RelativeDocumentMoniker": "Registros.cs",
+              "ToolTip": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\Registros.cs",
+              "RelativeToolTip": "Registros.cs",
+              "ViewState": "AQIAAHgAAAAAAAAAAAAAwI4AAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T21:16:41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Registros.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\Registros.cs",
+              "RelativeDocumentMoniker": "Registros.cs",
+              "ToolTip": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\Registros.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Registros.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T20:45:11.283Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "85fb91c5-5397-4ec1-a044-655668532234",
+        "Display": 1,
+        "X": 62,
+        "Y": 67,
+        "Width": 1536,
+        "Height": 727,
+        "WindowState": 2
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PilaAcueducto.cs",
+              "DocumentMoniker": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\PilaAcueducto.cs",
+              "RelativeDocumentMoniker": "PilaAcueducto.cs",
+              "ToolTip": "D:\\Documents\\UNAD\\Estructura de Datos\\2024\\NeivaSAS\\PilaAcueducto.cs",
+              "RelativeToolTip": "PilaAcueducto.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAowCYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T21:05:40.122Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
